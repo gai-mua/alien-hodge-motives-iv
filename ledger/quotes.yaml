@@ -1,0 +1,80 @@
+# Quotations of AHM IV (gate quotes). The Grothendieck entries are copied verbatim from the verified ledger of AHM III; the others were read in the original texts on 2026-12-01 (lit/).
+- id: G69-existence
+  source: grothendieck1969
+  locator: §1, p. 193
+  witness: lit/StandardConjs.pdf, page 1
+  status: primary
+  text: The first is an existence assertion for algebraic cycles (considerably weaker than the Tate conjectures), and is inspired by and formally analogous to Lefschetz's structure theorem on the cohomology of a smooth projective variety over the complex field.
+- id: G69-positivity
+  source: grothendieck1969
+  locator: §1, p. 193
+  witness: lit/StandardConjs.pdf, page 1
+  status: primary
+  text: The second is a statement of positivity, generalising Weil's well-known positivity theorem in the theory of abelian varieties. It is formally analogous to the famous Hodge inequalities, and is in fact a consequence of these in characteristic zero.
+- id: G69-amenable
+  source: grothendieck1969
+  locator: §3, p. 196
+  witness: lit/StandardConjs.pdf, page 4
+  status: primary
+  text: The conjecture seems to be most amenable in the form B. Note that B(X) is stable for products, hyperplane sections and specialisations.
+- id: G69-weil
+  source: grothendieck1969
+  locator: §4, Remark (2), p. 197
+  witness: lit/StandardConjs.pdf, page 5
+  status: primary
+  text: Thus, this implies all of Weil's conjectures.
+- id: G69-motives
+  source: grothendieck1969
+  locator: Conclusions, p. 198
+  witness: lit/StandardConjs.pdf, page 6
+  status: primary
+  text: The proof of the two standard conjectures would yield results going considerably further than Weil's conjectures. They would form the basis of the so-called "theory of motives" which is a systematic theory of "arithmetic properties" of algebraic varieties, as embodied in their groups of classes
+    of cycles for numerical equivalence.
+- id: G69-urgent
+  source: grothendieck1969
+  locator: Conclusions, p. 198
+  witness: lit/StandardConjs.pdf, page 6
+  status: primary
+  text: Alongside the problem of resolution of singularities, the proof of the standard conjectures seems to me to be the most urgent task in algebraic geometry.
+- id: Anc-footnote7
+  source: ancona2021
+  locator: Appendix A, footnote 7 (arXiv:1806.03216v3, p. 54)
+  witness: lit/1806.03216.pdf, page 54
+  status: primary
+  text: For example the proof of Proposition A.9 cannot apply to all cubic fourfolds as the smallest Q-Hodge structure containing the H1,3 of a cubic fourfold has in general dimension greater than two.
+- id: Anc-A10
+  source: ancona2021
+  locator: Remark A.10(2) (arXiv:1806.03216v3, p. 54)
+  witness: lit/1806.03216.pdf, page 54
+  status: primary
+  text: On the other hand we do not know examples (other than abelian fourfolds) where this strategy applies for a whole family of varieties and we expect such examples to be rare.
+- id: IIK-progress
+  source: iik2025
+  locator: Introduction, p. 1 (arXiv:2206.10086)
+  witness: lit/2206.10086.pdf, page 1
+  status: primary
+  text: While the Weil conjecture was proved by Deligne by other means and the semisimplicity of the category of numerical motives was directly shown by Jannsen [Jan92], the Hodge standard conjecture itself has seen very little progress.
+- id: Ara-lemma2
+  source: arapura2005
+  locator: Lemma 2 (arXiv:math/0502257v2, p. 1)
+  witness: lit/math_0502257.pdf, page 1
+  status: primary
+  text: Let X be a smooth rationally connected variety over an algebraically closed field K, then a positive multiple of the diagonal ∆⊂X × X is rationally equivalent to a sum ξ × X + Γ, where ξ ∈Z0(X) is a zero cycle, and Γ is supported on X × Z for some proper closed subset Z ⊂X.
+- id: Ara-B
+  source: arapura2005
+  locator: last paragraph (arXiv:math/0502257v2, p. 4)
+  witness: lit/math_0502257.pdf, page 4
+  status: primary
+  text: In particular, the Lefschetz standard conjecture holds for a rationally connected fourfold.
+- id: Voi-1.13
+  source: voisin2022gt
+  locator: Theorem 1.13(i) (arXiv:2010.05275v3, p. 8)
+  witness: lit/2010.05275.pdf, page 8
+  status: primary
+  text: For any smooth Fano complete intersection X ⊂PN of dimension n of hypersurfaces of degrees d1, . . . , dN−n, the morphism P∗of (11) is surjective.
+- id: Mil20-4.2
+  source: milne2020
+  locator: Proposition 4.2 (arXiv:2011.06563v1, p. 7)
+  witness: lit/2011.06563.pdf, page 7
+  status: primary
+  text: "Let H be a Weil cohomology theory on algebraic varieties over an algebraically closed field k, and let X and Y be algebraic varieties over k. Assume that there exists an algebraic correspondence α on X × Y such that α∗: H∗(X) → H∗(Y) is injective. If the Hodge standard conjecture holds for Y, then it holds for X."

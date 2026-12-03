@@ -1,0 +1,7 @@
+signature ( 20,  2): -A = R^2, R Q-self-adjoint: PASS;  'B<=0 on Z <=> Q>=0 on Z' on 30 A-stable Z: 0 failures
+signature (141, 42): -A = R^2, R Q-self-adjoint: PASS;  'B<=0 on Z <=> Q>=0 on Z' on 30 A-stable Z: 0 failures
+signature ( 37,  6): -A = R^2, R Q-self-adjoint: PASS;  'B<=0 on Z <=> Q>=0 on Z' on 30 A-stable Z: 0 failures
+signature (  5,  3): -A = R^2, R Q-self-adjoint: PASS;  'B<=0 on Z <=> Q>=0 on Z' on 30 A-stable Z: 0 failures
+control (sign pattern broken on one Hodge direction): real square root of -A exists: False (expected False)
+
+TRANSFER: ALL PASS

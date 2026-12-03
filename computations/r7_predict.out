@@ -1,0 +1,19 @@
+datum 0  q = 13    t_U = -6/13          a_q = -1014  ok
+datum 0  q = 19    t_U = -10/361        a_q = -190  ok
+datum 0  q = 37    t_U = 274/1369       a_q = 10138  ok
+datum 0  q = 43    t_U = 2198/1849      a_q = 94514  ok
+datum 0  q = 61    t_U = -4238/3721     a_q = -258518  ok
+datum 0  q = 67    t_U = -3402/4489     a_q = -227934  ok
+datum 0  q = 139   t_U = 6678/19321     a_q = 928242  ok
+datum 1  q = 11    t_U = 2/11           a_q = 242  ok
+datum 1  q = 101   t_U = -5678/10201    a_q = -573478  ok
+datum 2  q = 13    t_U = 162/169        a_q = 162  ok
+datum 2  q = 19    t_U = 410/361        a_q = 410  ok
+datum 2  q = 37    t_U = -2366/1369     a_q = -2366  ok
+datum 2  q = 43    t_U = -1030/1849     a_q = -1030  ok
+datum 2  q = 61    t_U = -3038/3721     a_q = -3038  ok
+datum 2  q = 67    t_U = 3450/4489      a_q = 3450  ok
+datum 2  q = 139   t_U = -26790/19321   a_q = -26790  ok
+datum 3  q = 61    t_U = -1214/3721     a_q = -74054  ok
+
+R7 PREDICT: ALL PASS

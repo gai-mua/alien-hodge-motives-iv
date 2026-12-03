@@ -1,0 +1,30 @@
+dimension n = 4
+  d = 2 : primitive Hodge numbers [0, 0, 1, 0, 0], b_n = 2, Hodge level 0, primitive signature (1,0), symmetric True, Fermat and Hirzebruch agree True
+  d = 3 : primitive Hodge numbers [0, 1, 20, 1, 0], b_n = 23, Hodge level 2, primitive signature (20,2), symmetric True, Fermat and Hirzebruch agree True
+  d = 4 : primitive Hodge numbers [0, 21, 141, 21, 0], b_n = 184, Hodge level 2, primitive signature (141,42), symmetric True, Fermat and Hirzebruch agree True
+  d = 5 : primitive Hodge numbers [0, 120, 580, 120, 0], b_n = 821, Hodge level 2, primitive signature (580,240), symmetric True, Fermat and Hirzebruch agree True
+  d = 6 : primitive Hodge numbers [1, 426, 1751, 426, 1], b_n = 2606, Hodge level 4, primitive signature (1753,852), symmetric True, Fermat and Hirzebruch agree True
+  d = 7 : primitive Hodge numbers [6, 1161, 4332, 1161, 6], b_n = 6667, Hodge level 4, primitive signature (4344,2322), symmetric True, Fermat and Hirzebruch agree True
+  d = 8 : primitive Hodge numbers [21, 2667, 9331, 2667, 21], b_n = 14708, Hodge level 4, primitive signature (9373,5334), symmetric True, Fermat and Hirzebruch agree True
+
+dimension n = 6
+  d = 2 : primitive Hodge numbers [0, 0, 0, 1, 0, 0, 0], b_n = 2, Hodge level 0, primitive signature (1,0), symmetric True, Fermat and Hirzebruch agree True
+  d = 3 : primitive Hodge numbers [0, 0, 8, 70, 8, 0, 0], b_n = 87, Hodge level 2, primitive signature (70,16), symmetric True, Fermat and Hirzebruch agree True
+  d = 4 : primitive Hodge numbers [0, 1, 266, 1107, 266, 1, 0], b_n = 1642, Hodge level 4, primitive signature (1109,532), symmetric True, Fermat and Hirzebruch agree True
+  d = 5 : primitive Hodge numbers [0, 36, 2472, 8092, 2472, 36, 0], b_n = 13109, Hodge level 4, primitive signature (8164,4944), symmetric True, Fermat and Hirzebruch agree True
+  d = 6 : primitive Hodge numbers [0, 330, 13140, 38165, 13140, 330, 0], b_n = 65106, Hodge level 4, primitive signature (38825,26280), symmetric True, Fermat and Hirzebruch agree True
+
+dimension n = 8
+  d = 2 : primitive Hodge numbers [0, 0, 0, 0, 1, 0, 0, 0, 0], b_n = 2, Hodge level 0, primitive signature (1,0), symmetric True, Fermat and Hirzebruch agree True
+  d = 3 : primitive Hodge numbers [0, 0, 0, 45, 252, 45, 0, 0, 0], b_n = 343, Hodge level 2, primitive signature (252,90), symmetric True, Fermat and Hirzebruch agree True
+  d = 4 : primitive Hodge numbers [0, 0, 55, 2850, 8953, 2850, 55, 0, 0], b_n = 14764, Hodge level 4, primitive signature (9063,5700), symmetric True, Fermat and Hirzebruch agree True
+
+dimension n = 10
+  d = 2 : primitive Hodge numbers [0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0], b_n = 2, Hodge level 0, primitive signature (1,0), symmetric True, Fermat and Hirzebruch agree True
+  d = 3 : primitive Hodge numbers [0, 0, 0, 1, 220, 924, 220, 1, 0, 0, 0], b_n = 1367, Hodge level 4, primitive signature (926,440), symmetric True, Fermat and Hirzebruch agree True
+
+dimension n = 12
+  d = 2 : primitive Hodge numbers [0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0], b_n = 2, Hodge level 0, primitive signature (1,0), symmetric True, Fermat and Hirzebruch agree True
+  d = 3 : primitive Hodge numbers [0, 0, 0, 0, 14, 1001, 3432, 1001, 14, 0, 0, 0, 0], b_n = 5463, Hodge level 4, primitive signature (3460,2002), symmetric True, Fermat and Hirzebruch agree True
+
+JACOBIAN RING: ALL PASS

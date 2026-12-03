@@ -1,0 +1,16 @@
+m = 3  Q = 2^2 = 4 : #Phi(F_Q) = 693, trace on H^4_prim(2) = 22, b_4 - 1 = 22, Frobenius trivial
+m = 3  Q = 5^2 = 25 : #Phi(F_Q) = 420651, trace on H^4_prim(2) = 22, b_4 - 1 = 22, Frobenius trivial
+m = 3  Q = 11^2 = 121 : #Phi(F_Q) = 216467307, trace on H^4_prim(2) = 22, b_4 - 1 = 22, Frobenius trivial
+m = 3  Q = 7^1 = 7 : #Phi(F_Q) = 3690, trace on H^4_prim(2) = 127/7, b_4 - 1 = 22, not trivial
+m = 4  Q = 3^2 = 9 : #Phi(F_Q) = 22204, trace on H^4_prim(2) = 183, b_4 - 1 = 183, Frobenius trivial
+m = 4  Q = 7^2 = 49 : #Phi(F_Q) = 6324284, trace on H^4_prim(2) = 183, b_4 - 1 = 183, Frobenius trivial
+m = 4  Q = 5^1 = 5 : #Phi(F_Q) = 1536, trace on H^4_prim(2) = 151/5, b_4 - 1 = 183, not trivial
+m = 5  Q = 2^4 = 16 : #Phi(F_Q) = 279825, trace on H^4_prim(2) = 820, b_4 - 1 = 820, Frobenius trivial
+m = 5  Q = 3^4 = 81 : #Phi(F_Q) = 48964825, trace on H^4_prim(2) = 820, b_4 - 1 = 820, Frobenius trivial
+m = 5  Q = 19^2 = 361 : #Phi(F_Q) = 17137602825, trace on H^4_prim(2) = 820, b_4 - 1 = 820, Frobenius trivial
+m = 5  Q = 11^1 = 11 : #Phi(F_Q) = 36950, trace on H^4_prim(2) = 1895/11, b_4 - 1 = 820, not trivial
+m = 6  Q = 5^2 = 25 : #Phi(F_Q) = 2035026, trace on H^4_prim(2) = 2605, b_4 - 1 = 2605, Frobenius trivial
+m = 6  Q = 11^2 = 121 : #Phi(F_Q) = 254285010, trace on H^4_prim(2) = 2605, b_4 - 1 = 2605, Frobenius trivial
+m = 6  Q = 7^1 = 7 : #Phi(F_Q) = 0, trace on H^4_prim(2) = -2801/49, b_4 - 1 = 2605, not trivial
+
+FERMAT POINTS: ALL PASS

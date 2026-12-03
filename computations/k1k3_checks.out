@@ -1,0 +1,32 @@
+K1a  Fujiki = tr tr + 2 tr(..)  (200 random cases): max rel. error 1.14e-14  PASS
+K1b  m =  1, r = 0, Rosati positive            primitive dim    1 : positive definite
+K1b  m =  1, r = 1, Rosati positive            primitive dim    2 : positive definite
+K1b  m =  1, r = 3, Rosati positive            primitive dim    4 : positive definite
+K1b  m =  1, r = 3, Rosati violated (control)  primitive dim    4 : NOT positive definite
+K1b  m =  2, r = 0, Rosati positive            primitive dim    3 : positive definite
+K1b  m =  2, r = 1, Rosati positive            primitive dim    4 : positive definite
+K1b  m =  2, r = 3, Rosati positive            primitive dim    6 : positive definite
+K1b  m =  2, r = 3, Rosati violated (control)  primitive dim    6 : NOT positive definite
+K1b  m =  5, r = 0, Rosati positive            primitive dim   15 : positive definite
+K1b  m =  5, r = 1, Rosati positive            primitive dim   16 : positive definite
+K1b  m =  5, r = 3, Rosati positive            primitive dim   18 : positive definite
+K1b  m =  5, r = 3, Rosati violated (control)  primitive dim   18 : NOT positive definite
+K1b  m = 10, r = 0, Rosati positive            primitive dim   55 : positive definite
+K1b  m = 10, r = 1, Rosati positive            primitive dim   56 : positive definite
+K1b  m = 10, r = 3, Rosati positive            primitive dim   58 : positive definite
+K1b  m = 10, r = 3, Rosati violated (control)  primitive dim   58 : NOT positive definite
+K1b  m = 21, r = 0, Rosati positive            primitive dim  231 : positive definite
+K1b  m = 21, r = 1, Rosati positive            primitive dim  232 : positive definite
+K1b  m = 21, r = 3, Rosati positive            primitive dim  234 : positive definite
+K1b  m = 21, r = 3, Rosati violated (control)  primitive dim  234 : NOT positive definite
+K1b  PASS
+K1c  H^4_prim(Y)_C signature (20, 2); BBF on g-perp in H^2(F) signature (2, 20)  =>  q(ax, ay) = -(x.y)
+     Fujiki on F: int a^4 = 3 q(a)^2, q(g) = 6, int g^4 = 108 = deg F(Y) in the Pluecker embedding: PASS
+     int (ax)(ay) g^2 = q(ax,ay) q(g,g) + 2 q(ax,g) q(ay,g) = 6 q(ax,ay) = -6 (x.y)   (q(ax, g) = 0)
+     Over F_p-bar the primitive Tate lattice of a supersingular cubic has rank 22 (b_4 = 23) and is positive definite, signature (22, 0)
+     (Theorem M), against (20, 2) in Betti cohomology: exactly the two-sign alien switch of AHM I, layer I.
+K3   Picard: self-intersection, row sum (p^2-1)^2, edge (p^{3/2}+p^{1/2})^2 = p(p+1)^2,
+     trivial eigenvalue above the edge, adjunction 2g-2 = Z^2 + Z.K  (p = 2..59): PASS
+     tempered window [p(p-1)^2, p(p+1)^2] for p = 3, 5, 7: [(12, 48), (80, 180), (252, 448)]
+
+K1/K3: ALL PASS

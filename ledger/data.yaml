@@ -1,0 +1,234 @@
+# Numbers printed in AHM IV and the computation output that records each (gate "data"): `paper` is a regular expression that
+# must occur in the source of the paper, `value` one that must occur in `file` (paths relative to paper work/).
+- name: quartic fourfold Hodge numbers
+  paper: '\$\(4\)\$ & \$5\$ & \$2\$ & \$3\$ & \$0\$ & \$21\$ & \$141\$ & \$\(141,42\)\$'
+  file: ../theory/compute/ci_hodge.out
+  value: '\(4,\) in P\^5 +2 +3 +0 21 142 +2 +M\*-class +SO\(141,42\)'
+- name: quintic fourfold Hodge numbers
+  paper: '\$\(5\)\$ & \$5\$ & \$1\$ & \$2\$ & \$0\$ & \$120\$ & \$580\$ & \$\(580,240\)\$'
+  file: ../theory/compute/ci_hodge.out
+  value: '\(5,\) in P\^5 +1 +2 +0 120 581 +2 +M\*-class +SO\(580,240\)'
+- name: (2,2,2) Hodge numbers
+  paper: '\$\(2,2,2\)\$ & \$7\$ & \$2\$ & \$3\$ & \$0\$ & \$3\$ & \$37\$ & \$\(37,6\)\$'
+  file: ../theory/compute/ci_hodge.out
+  value: '\(2, 2, 2\) in P\^7 +2 +3 +0 3 38 +2 +M\*-class +SO\(37,6\)'
+- name: sextic fourfold middle Hodge numbers
+  paper: 'middle Hodge numbers \$1,426,1752,426,1\$'
+  file: ../theory/compute/ci_hodge.out
+  value: 'sextic fourfold \(CY\) +middle Hodge numbers h\^\{m,0\}..h\^\{0,m\}: \[1, 426, 1752, 426, 1\]'
+- name: cubic sixfold middle Hodge numbers
+  paper: 'the cubic sixfold has \$0,0,8,71,8,0,0\$'
+  file: ../theory/compute/level2_harvest.out
+  value: '\(3,\) in P\^7 +6 +\[0, 0, 8, 71, 8, 0, 0\]'
+- name: Asai pair world 0 q = 73
+  paper: '\$73\$ & \$734\\pm64\\sqrt2\$'
+  file: ../theory/compute/r7_galois.out
+  value: '73 +1 +530564 +1093896 +True +True +True +True +\(1468 \+- 128 sqrt2\)/2'
+- name: Asai pair world 1 q = 41
+  paper: '\$41\$ & \$168\\pm72\\sqrt\{10\}\$'
+  file: ../theory/compute/r7_galois.out
+  value: '41 +1 +-23616 +160128 +True +True +True +True +\(336 \+- 144 sqrt10\)/2'
+- name: Asai pair world 2 q = 97
+  paper: '\$97\$ & \$22\\pm112\\sqrt2\$'
+  file: ../theory/compute/r7_galois.out
+  value: '97 +1 +-24604 +51144 +True +True +True +True +\(44 \+- 224 sqrt2\)/2'
+- name: split primes tested
+  paper: 'fourteen primes of the data'
+  file: ../theory/compute/r7_galois.out
+  value: 'split primes tested: 14'
+- name: inert world 0 q = 13
+  paper: '\$0\$ & \$13\$ & \$-6/13\$ & \$-78\$'
+  file: ../theory/compute/r7_structure.out
+  value: '13 +-1 +-334/169 +-6/13 +-78 +True +True'
+- name: inert world 2 q = 139
+  paper: '\$2\$ & \$139\$ & \$-26790/19321\$ & \$-26790\$'
+  file: ../theory/compute/r7_structure.out
+  value: '139 +-1 +-178/139 +-26790/19321 +-26790 +True +True'
+- name: amplification n = 6, s = 1, k = 17
+  paper: '\$1\$ & \$0.1667\$ & \$0.2778\$ & \$0.4012\$ & \$0.4805\$ & \$0.4992\$ & \$0.5000\$'
+  file: ../theory/compute/sign_tensor_power.out
+  value: "s = 1 : \\['0.1667', '0.2778', '0.4012', '0.4805', '0.4992', '0.5000'\\]"
+- name: threshold k = 5
+  paper: '\$4400\$ of \$7776\$'
+  file: ../theory/compute/sign_tensor_power.out
+  value: 'k = +5 : need dim W > 4400 of 7776'
+- name: tensor power controls
+  paper: 'has \$3\$, \$18\$ and \$108\$ for \$k=1,2,3\$'
+  file: ../theory/compute/amplification_pilot.out
+  value: '\[\(3, 3, 0, 3\), \(18, 18, 0, 18\), \(108, 108, 0, 108\)\]'
+- name: Picard tempered window
+  paper: '\$\[12,48\]\$, \$\[80,180\]\$, \$\[252,448\]\$'
+  file: ../theory/compute/k1k3_checks.out
+  value: '\[\(12, 48\), \(80, 180\), \(252, 448\)\]'
+- name: transfer models
+  paper: '\$\(20,2\)\$, \$\(141,42\)\$, \$\(37,6\)\$ and \$\(5,3\)\$'
+  file: ../theory/compute/transfer_check.out
+  value: 'signature \(  5,  3\): -A = R\^2, R Q-self-adjoint: PASS;  .B<=0 on Z <=> Q>=0 on Z. on 30 A-stable Z: 0 failures'
+- name: ladder table d = 8
+  paper: '\$8\$ & \$\+\$ & \$\+\$ & \$\+\$ & \$\+\$ & \$-\$ & \$-\$ & \$-\$'
+  file: ../theory/compute/hodge_ladder.out
+  value: 'g = 8  : +\+ +\+ +\+ +\+ +- +- +-'
+- name: K3 degree bound cubic
+  paper: 'cubic & \$\(3,6,3\)\$ & \$6\\le d\\le12\$ & \$d\\le18\$'
+  file: ../theory/compute/surfaces_hasse.out
+  value: 'cubic +K3 surfaces: 6 <= d <= 12 ; abelian surfaces: d <= 18'
+- name: quintic Hasse invariants
+  paper: '\$\(821,0\)\$ against \$\(581,240\)\$'
+  file: ../theory/compute/surfaces_hasse.out
+  value: 'quintic +dim 821 +Betti \(\+,-\) = \(581,240\): eps_2 = \+1 eps_inf = \+1'
+- name: Fermat Hodge characters
+  paper: 'the lines spanned by Hodge classes number \$20\$, \$141\$ and \$400\$'
+  file: ../theory/compute/fermat_tate.out
+  value: 'm = 3 : 20, m = 4 : 141, m = 5 : 400'
+- name: Fermat quintic supersingular
+  paper: '\$\\\{19\\\}\$ for \$m=3,4,5\$, every line carries Tate classes'
+  file: ../theory/compute/fermat_tate.out
+  value: 'm = 5  p = 19   q = p\^2  supersingular   Tate lines \[0, 120, 580, 120, 0\]  total 820 of 820'
+- name: quartic fourfold lines canonical
+  paper: '\$\(4\)\$ & \$5\$ & \$2\$ & \$3\$ & \$4\$ & \$21\$'
+  file: ../theory/compute/ci_tables.out
+  value: '\(4,\) +5 +2 +3 +k = 4 +21'
+- name: wall table sextic
+  paper: '\$\(6\)\$ & \$5\$ & \$0\$ & \$1,426,1752,426,1\$ & \$\(1753,852\)\$'
+  file: ../theory/compute/ci_tables.out
+  value: '\(6,\) +5 +0 +\[1, 426, 1752, 426, 1\] +\(1753, 852\)'
+- name: quintic scheme of lines invariants
+  paper: '\$\(5\)\$ & \$2\$ & \$6125\$ & \$309375\$ & \$67125\$ & \$496125\$'
+  file: ../theory/compute/fano_invariants.out
+  value: '\(5,\) +5 +2 +6125 +309375 +67125 +\[67125, -175125, 67125\] K\^2 = 496125'
+- name: Hermitian quartic determinant
+  paper: 'of determinant \$3\^\{42\}\$'
+  file: ../theory/compute/hermitian_planes.out
+  value: 'determinant of the lattice spanned by the planes: 109418989131512359209 = 3\^42'
+- name: Hermitian quintic rank
+  paper: 'span a space of dimension \$821=b_4\(X_4\)\$'
+  file: ../theory/compute/hermitian_planes.out
+  value: 'Gram matrix of 821 planes independent modulo 32749: smallest eigenvalue .*positive definite'
+- name: Leech theta series
+  paper: '1784=2.cdot892'
+  file: ../theory/compute/plane_lattice_q2.out
+  value: 'theta series of the plane lattice: 1 \+ 0 q\^1 \+ 0 q\^2 \+ 1784 q\^3 \+ 51678 q\^4'
+- name: quintic comparison constant
+  paper: '\$\(5\)\$ & \$820\$ & \$-95875\$ & \$650\$ & \$1225\$ & \$120\$ & \$120\$'
+  file: ../theory/compute/fano_constants.out
+  value: '\(5,\) +2 +820 +-95875 +\[.0., .650., .1225., .650., .0.\] +120 +120'
+- name: (2,2,2,2) comparison constant
+  paper: '\$\(2,2,2,2\)\$ & \$219\$ & \$-3328\$ & \$48\$ & \$80\$ & \$16\$ & \$16\$'
+  file: ../theory/compute/fano_constants.out
+  value: '\(2, 2, 2, 2\) +2 +219 +-3328 +\[.0., .48., .80., .48., .0.\] +16 +16'
+- name: Fermat cubic planes
+  paper: 'has determinant .27. and discriminant group'
+  file: ../theory/compute/fermat_cubic_snf.out
+  value: 'rank 21, det 27, discriminant group Z/3 x Z/9'
+- name: Fermat cubic planes p = 5
+  paper: 'that is in characteristics .7., .13., .5. and .2.'
+  file: ../theory/compute/fermat_cubic_planes.out
+  value: 'p = 5   \(supersingular\) : 405 planes, rank 21, positive definite: True, determinant of the lattice of planes 27'
+- name: Fermat m = 12 signature
+  paper: '\$12\$ & \$462,28897,88914,28897,462\$ & \$\(89837,57794\)\$'
+  file: ../theory/compute/fermat_table.out
+  value: '12 +\[462, 28897, 88914, 28897, 462\] +\(89837, 57794\)'
+- name: ladder determinant d = 8
+  paper: 'N_8=93'
+  file: ../theory/compute/ladder_symbolic.out
+  value: 'd = 8 : size 70 ; det .* = -\(T - 2\)\*\*93\*\(T \+ 2\)\*\*93'
+- name: ladder minor d = 6
+  paper: '36\(4-T\^2\)\(T\^6-28T\^4\+8T\^2\+640\)'
+  file: ../theory/compute/ladder_symbolic.out
+  value: 'leading minor  6 : -36\*\(T - 2\)\*\(T \+ 2\)\*\(T\*\*6 - 28\*T\*\*4 \+ 8\*T\*\*2 \+ 640\)'
+- name: cubic sixfold constant
+  paper: '\$\(3\)\$ & \$6\$ & \$5\$ & \$86\$ & \$53541\$ & \$432\$'
+  file: ../theory/compute/linear_constants.out
+  value: '\(3,\) +6 +2 +5 .* +86 +53541 +-432 +\(-1\)\^i c = 432'
+- name: cubic eightfold constant
+  paper: '\$\(3\)\$ & \$8\$ & \$4\$ & \$342\$ & \$-17561610\$ & \$71280\$'
+  file: ../theory/compute/linear_constants.out
+  value: '\(3,\) +8 +3 +4 .* +342 +-17561610 +71280 +\(-1\)\^i c = 71280'
+- name: predicted a_q datum 0 q = 139
+  paper: '\$0\$ & \$139\$ & \$928242\$'
+  file: ../theory/compute/r7_predict.out
+  value: 'datum 0  q = 139 +t_U = 6678/19321 +a_q = 928242  ok'
+- name: level two CI dimension 10
+  paper: '\$10\$ & \$\(2,2,2,2\)\$ & \$14\$ & \$0,0,0,0,225,996,225,0,0,0,0\$'
+  file: ../theory/compute/level2_ci.out
+  value: '10 +\(2, 2, 2, 2\) +14 +\[0, 0, 0, 0, 225, 996, 225, 0, 0, 0, 0\] +2 +-10'
+- name: Jacobian ring septic fourfold
+  paper: '\$4\$ & \$7\$ & \$6,1161,4332,1161,6\$ & \$4\$ & \$\(4344,2322\)\$'
+  file: ../theory/compute/jacobian_ring.out
+  value: 'd = 7 : primitive Hodge numbers \[6, 1161, 4332, 1161, 6\], b_n = 6667, Hodge level 4, primitive signature \(4344,2322\)'
+- name: Jacobian ring quartic sixfold
+  paper: '\$6\$ & \$4\$ & \$0,1,266,1107,266,1,0\$ & \$4\$ & \$\(1109,532\)\$'
+  file: ../theory/compute/jacobian_ring.out
+  value: 'd = 4 : primitive Hodge numbers \[0, 1, 266, 1107, 266, 1, 0\], b_n = 1642, Hodge level 4, primitive signature \(1109,532\)'
+- name: Jacobian ring quartic eightfold
+  paper: '\$8\$ & \$4\$ & \$0,0,55,2850,8953,2850,55,0,0\$ & \$4\$ & \$\(9063,5700\)\$'
+  file: ../theory/compute/jacobian_ring.out
+  value: 'd = 4 : primitive Hodge numbers \[0, 0, 55, 2850, 8953, 2850, 55, 0, 0\], b_n = 14764, Hodge level 4, primitive signature \(9063,5700\)'
+- name: Jacobian ring cubic eightfold
+  paper: '\$8\$ & \$3\$ & \$0,0,0,45,252,45,0,0,0\$ & \$2\$ & \$\(252,90\)\$'
+  file: ../theory/compute/jacobian_ring.out
+  value: 'd = 3 : primitive Hodge numbers \[0, 0, 0, 45, 252, 45, 0, 0, 0\], b_n = 343, Hodge level 2, primitive signature \(252,90\)'
+- name: Fermat quartic planes
+  paper: 'has rank \$21\$, \$142\$, \$401\$ for \$m=3,4,5\$'
+  file: ../theory/compute/fermat_planes.out
+  value: 'm = 4 over F_17 : 960 planes, rank 142, positive definite \(exact LDL\): True, determinant \d+ = 2\^126'
+- name: Fermat quintic planes
+  paper: 'of determinant \$3\^3\$, \$2\^\{126\}\$, \$5\^\{303\}\$ for \$m=3,4,5\$'
+  file: ../theory/compute/fermat_planes.out
+  value: 'm = 5 over F_11 : 1875 planes, rank 401, positive definite \(eigenvalue [0-9.]+ > [0-9.e-]+\): True, determinant \d+ = 5\^303'
+- name: Fermat cubic planes (all degrees run)
+  paper: 'over \$\\F_7\$, \$\\F_\{17\}\$ and \$\\F_\{11\}\$ for \$m=3,4,5\$'
+  file: ../theory/compute/fermat_planes.out
+  value: 'm = 3 over F_7 : 405 planes, rank 21, positive definite \(exact LDL\): True, determinant 27 = 3\^3'
+- name: Fermat Hodge characters m = 5
+  paper: 'only \$400\$ of the \$580\$ primitive characters of type \$\(2,2\)\$'
+  file: ../theory/compute/fermat_tate.out
+  value: 'm = 3 : 20, m = 4 : 141, m = 5 : 400'
+- name: Dwork monodromy Lie algebra
+  paper: 'the Lie algebra generated by the conjugates \$gNg\^\{-1\}\$ for \$g\$ in \$H\$ has dimension \$10\$'
+  file: ../theory/compute/dwork_monodromy.out
+  value: 'Lie algebra generated by the conjugates of log B: dimension 10 ; contained in so\(S\): True'
+- name: Dwork invariant form
+  paper: 'spanned by a non-degenerate form \$S\$ of signature \$\(3,2\)\$'
+  file: ../theory/compute/dwork_monodromy.out
+  value: 'invariant symmetric forms: dimension 1'
+- name: quadric Schubert check
+  paper: 'Fano.Q..g.3.{1,3}alpha.x..2=-4=-2'
+  file: ../theory/compute/quadric_check.out
+  value: 'int_F g.3 alpha.x..2 = -4'
+- name: cubic tenfold Hodge numbers
+  paper: '\$10\$ & \$3\$ & \$0,0,0,1,220,924,220,1,0,0,0\$ & \$\(926,440\)\$'
+  file: ../theory/compute/jacobian_ring.out
+  value: 'd = 3 : primitive Hodge numbers \[0, 0, 0, 1, 220, 924, 220, 1, 0, 0, 0\], b_n = 1367, Hodge level 4, primitive signature \(926,440\)'
+- name: cubic twelvefold Hodge numbers
+  paper: '\$12\$ & \$3\$ & \$0,0,0,0,14,1001,3432,1001,14,0,0,0,0\$ & \$\(3460,2002\)\$'
+  file: ../theory/compute/jacobian_ring.out
+  value: 'd = 3 : primitive Hodge numbers \[0, 0, 0, 0, 14, 1001, 3432, 1001, 14, 0, 0, 0, 0\], b_n = 5463, Hodge level 4, primitive signature \(3460,2002\)'
+- name: parity (2,4)
+  paper: '\$\(2,4\)\$ & \$77\$ & \$548\$ & \$154\$ & \$2\$'
+  file: ../theory/compute/parity_table.out
+  value: '\(2, 4\) +0 +77 +548 +154 2, -1'
+- name: parity (2,2,3)
+  paper: '\$\(2,2,3\)\$ & \$42\$ & \$320\$ & \$84\$ & \$0\$'
+  file: ../theory/compute/parity_table.out
+  value: '\(2, 2, 3\) +0 +42 +320 +84 0, \+1'
+- name: parity septic
+  paper: '\$\(7\)\$ & \$1161\$ & \$6667\$ & \$2322\$ & \$2\$'
+  file: ../theory/compute/parity_table.out
+  value: '\(7,\) +6 +1161 +6667 +2322 2, -1'
+- name: Fermat cubic points over F_121
+  paper: '\$3\$ & \$11\$ & \$11\^2\$ & \$216467307\$ & \$22\$ & \$22\$'
+  file: ../theory/compute/fermat_points.out
+  value: 'm = 3  Q = 11\^2 = 121 : #Phi\(F_Q\) = 216467307, trace on H\^4_prim\(2\) = 22, b_4 - 1 = 22, Frobenius trivial'
+- name: Fermat quintic points over F_361
+  paper: '\$5\$ & \$19\$ & \$19\^2\$ & \$17137602825\$ & \$820\$ & \$820\$'
+  file: ../theory/compute/fermat_points.out
+  value: 'm = 5  Q = 19\^2 = 361 : #Phi\(F_Q\) = 17137602825, trace on H\^4_prim\(2\) = 820, b_4 - 1 = 820, Frobenius trivial'
+- name: Fermat sextic points over F_121
+  paper: '\$6\$ & \$11\$ & \$11\^2\$ & \$254285010\$ & \$2605\$ & \$2605\$'
+  file: ../theory/compute/fermat_points.out
+  value: 'm = 6  Q = 11\^2 = 121 : #Phi\(F_Q\) = 254285010, trace on H\^4_prim\(2\) = 2605, b_4 - 1 = 2605, Frobenius trivial'
+- name: Fermat quintic points over F_11
+  paper: '\$5\$ & \$11\$ & \$11\$ & \$36950\$ & \$1895/11\$ & \$820\$'
+  file: ../theory/compute/fermat_points.out
+  value: 'm = 5  Q = 11\^1 = 11 : #Phi\(F_Q\) = 36950, trace on H\^4_prim\(2\) = 1895/11'

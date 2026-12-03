@@ -1,0 +1,5 @@
+int_F g^3 alpha(x)^2 = -4  (x.x = 2, so c = 2 )
+int_F g^3 alpha(h^2)^2 = 20  (h^2.h^2 = 2, so lambda_2 = 10 )
+int_F g^3 alpha(x) alpha(h^2) = 0  (alpha(x) is g-primitive: int g^4 alpha(x) = 0 )
+
+QUADRIC CHECK: ALL PASS

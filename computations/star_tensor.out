@@ -1,0 +1,4 @@
+Weyl element: w(L^r x) = (-1)^r r!/(m-r)! L^{m-r} x for m = 0..8: PASS
+star(V (x) W) = (-1)^{n n'} star(V) (x) star(W) for primitive degrees n, n' of the factors: PASS []
+
+STAR TENSOR: ALL PASS

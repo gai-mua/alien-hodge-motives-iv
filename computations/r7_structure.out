@@ -1,0 +1,45 @@
+== world 0  hodge [2, 1, 1, 1, 2]  S-block [3, 0]  R-block Betti [2, 2]
+   q    det  W (S-block) t_W            U (R-block) t_U            q^2 t_U    |T|<2  (G)   
+   7    +1   (R split at q: no Tate line in R)
+   13   -1   -334/169                   -6/13                      -78        True   True  
+   19   -1   -146/361                   -10/361                    -10        True   True  
+   31   +1   (R split at q: no Tate line in R)
+   37   -1   -2414/1369                 274/1369                   274        True   True  
+   43   -1   -562/1849                  2198/1849                  2198       True   True  
+   61   -1   -3598/3721                 -4238/3721                 -4238      True   True  
+   67   -1   -2578/4489                 -3402/4489                 -3402      True   True  
+   73   +1   (R split at q: no Tate line in R)
+   79   +1   (R split at q: no Tate line in R)
+   103  +1   (R split at q: no Tate line in R)
+   127  +1   (R split at q: no Tate line in R)
+   139  -1   -38386/19321               6678/19321                 6678       True   True  
+== world 1  hodge [2, 1, 1, 1, 2]  S-block [3, 0]  R-block Betti [2, 2]
+   q    det  W (S-block) t_W            U (R-block) t_U            q^2 t_U    |T|<2  (G)   
+   11   -1   -178/121                   2/11                       22         True   True  
+   31   +1   (R split at q: no Tate line in R)
+   41   +1   (R split at q: no Tate line in R)
+   61   -1   ?                          5102/3721                  5102       True   True    (W/U not separated; both candidates checked)
+   61   -1   ?                          -5138/3721                 -5138      True   True    (W/U not separated; both candidates checked)
+   71   +1   (R split at q: no Tate line in R)
+   101  -1   -16558/10201               -5678/10201                -5678      True   True  
+== world 2  hodge [1, 1, 3, 1, 1]  S-block [1, 2]  R-block Betti [4, 0]
+   q    det  W (S-block) t_W            U (R-block) t_U            q^2 t_U    |T|<2  (G)   
+   7    +1   (R split at q: no Tate line in R)
+   13   -1   -22/13                     162/169                    162        True   True  
+   19   -1   -2/19                      410/361                    410        True   True  
+   31   +1   (R split at q: no Tate line in R)
+   37   -1   -38/37                     -2366/1369                 -2366      True   True  
+   43   -1   -82/43                     -1030/1849                 -1030      True   True  
+   61   -1   -118/61                    -3038/3721                 -3038      True   True  
+   67   -1   -130/67                    3450/4489                  3450       True   True  
+   73   +1   (R split at q: no Tate line in R)
+   97   +1   (R split at q: no Tate line in R)
+   127  +1   (R split at q: no Tate line in R)
+   139  -1   -178/139                   -26790/19321               -26790     True   True  
+== world 3  hodge [2, 1, 1, 1, 2]  S-block [3, 0]  R-block Betti [2, 2]
+   q    det  W (S-block) t_W            U (R-block) t_U            q^2 t_U    |T|<2  (G)   
+   31   -1   ?                          590/961                    590        True   True    (W/U not separated; both candidates checked)
+   31   -1   ?                          -1018/961                  -1018      True   True    (W/U not separated; both candidates checked)
+   61   -1   -6542/3721                 -1214/3721                 -1214      True   True  
+
+R7 STRUCTURE: ALL PASS

@@ -1,0 +1,11 @@
+rank 23, determinant of the plane lattice 4
+LLL-reduced Gram matrix: diagonal [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+theta series of the plane lattice: 1 + 0 q^1 + 0 q^2 + 1784 q^3 + 51678 q^4
+discriminant group L^dual/L: Z/2 x Z/2
+order of L^dual/L by enumeration: 4
+index-2 integral overlattices: 3 ; norms of glue vectors mod 2: [1, 0, 1]
+   overlattice: det 1, odd, vectors of norm 1, 2, 3: 0, 0, 4600
+   overlattice: det 1, odd, vectors of norm 1, 2, 3: 0, 0, 4600
+   overlattice: det 1, odd, vectors of norm 1, 2, 3: 0, 0, 4600
+
+PLANE LATTICE Q2: done

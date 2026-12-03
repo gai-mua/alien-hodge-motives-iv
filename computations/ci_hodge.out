@@ -1,0 +1,20 @@
+self-test (cubic fourfold h^{3,1},h^{2,2},h^{1,3} = 1,21,1; quartic K3 = 1,20,1): PASS
+
+X                  index  dimF1  h^{4,0} h^{3,1} h^{2,2} (middle) level  verdict    real form of SO(V) (very general member)
+(2,) in P^5        4      5      0 0 2                          0      M*-class   SO(1,0) level 0
+(3,) in P^5        3      4      0 1 21                         2      M*-class   SO(20,2) Hermitian (K3 type)
+(4,) in P^5        2      3      0 21 142                       2      M*-class   SO(141,42) non-Hermitian
+(5,) in P^5        1      2      0 120 581                      2      M*-class   SO(580,240) non-Hermitian
+(2, 2) in P^6      3      4      0 0 8                          0      M*-class   SO(7,0) level 0
+(2, 3) in P^6      2      3      0 8 70                         2      M*-class   SO(69,16) non-Hermitian
+(2, 4) in P^6      1      2      0 77 394                       2      M*-class   SO(393,154) non-Hermitian
+(3, 3) in P^6      1      2      0 49 267                       2      M*-class   SO(266,98) non-Hermitian
+(2, 2, 2) in P^7   2      3      0 3 38                         2      M*-class   SO(37,6) non-Hermitian
+(2, 2, 3) in P^7   1      2      0 42 236                       2      M*-class   SO(235,84) non-Hermitian
+(2, 2, 2, 2) in P^8 1      2      0 27 166                       2      M*-class   SO(165,54) non-Hermitian
+
+sextic fourfold (CY)   middle Hodge numbers h^{m,0}..h^{0,m}: [1, 426, 1752, 426, 1]
+septic fourfold        middle Hodge numbers h^{m,0}..h^{0,m}: [6, 1161, 4333, 1161, 6]
+cubic sixfold          middle Hodge numbers h^{m,0}..h^{0,m}: [0, 0, 8, 71, 8, 0, 0]
+
+CI HODGE: ALL PASS

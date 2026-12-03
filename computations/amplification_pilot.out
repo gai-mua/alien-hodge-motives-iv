@@ -1,0 +1,28 @@
+== 1. Theorem B blocks: G_4(T)^{(x)k}, k = 1, 2, 3 (rank 6, 36, 216)
+  p=3, a=-8    T = -8/9     k=1: positive definite (6 exact pivots); k=2: positive definite (36 exact pivots); k=3: positive definite (216 exact pivots)
+  p=3, a=-16   T = -16/9    k=1: positive definite (6 exact pivots); k=2: positive definite (36 exact pivots); k=3: positive definite (216 exact pivots)
+  p=5, a=6     T = 6/25     k=1: positive definite (6 exact pivots); k=2: positive definite (36 exact pivots); k=3: positive definite (216 exact pivots)
+  p=5, a=-38   T = -38/25   k=1: positive definite (6 exact pivots); k=2: positive definite (36 exact pivots); k=3: positive definite (216 exact pivots)
+
+== 2. Controls off the Ramanujan interval: the law s_k = (n^k-(n-2s)^k)/2
+  T = 2.5000    s = 3   (+,-,0, predicted s_k): [(3, 3, 0, 3), (18, 18, 0, 18), (108, 108, 0, 108)]
+  T = 3.3333    s = 3   (+,-,0, predicted s_k): [(3, 3, 0, 3), (18, 18, 0, 18), (108, 108, 0, 108)]
+  T = 9.1111    s = 3   (+,-,0, predicted s_k): [(3, 3, 0, 3), (18, 18, 0, 18), (108, 108, 0, 108)]
+
+== 3. Thresholds for a block of rank n = 6 (positive directions needed at level k)
+  k = 1           : all 6
+  k = 2 (Rosati)  : > (n-1)^2 + 1 = 26 of 36, provided one positive vector exists
+  k = 3 (odd)     : > (n^k+(n-2)^k)/2 = 140 of 216
+  k = 5 (odd)     : > (n^k+(n-2)^k)/2 = 4400 of 7776
+  k = 7 (odd)     : > (n^k+(n-2)^k)/2 = 148160 of 279936
+  supply inside the block: Hecke algebra acts by scalars (dim 1);
+  the Gysin/restriction correspondences generate all of End(L_TL) (dim 36), whose Rosati form is
+  G_4(T) (x) G_4(T)^{-1}: positive exactly when |T| < 2.  No direction is gained for free.
+
+== 4. Neutrality checks
+  (a) local: s_k mod 4 depends only on s mod 4 : 0 violations
+  (b) commutative: n <= (n-1)^2 + 1 for n = 1..59 : 0 violations
+  (c) odd-k criterion  2 p_k > n^k + (n-2)^k  <=>  s = 0 : 0 violations
+  (d) even-k exception: s = n gives s_k = 0 for even k : 0 violations of the exception
+
+R1 PILOT: ALL PASS

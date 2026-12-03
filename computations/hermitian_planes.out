@@ -1,0 +1,20 @@
+q = 2 : Fermat hypersurface of degree 3 over F_4 ; isotropic points 693 (expected 693) ; planes in all 891
+   all planes enumerated: 891
+   rank of the Gram matrix: 23 (b_4 = 23) ; positive eigenvalues 23, negative 0, smallest positive 108.0000
+   Gram matrix of 23 planes independent modulo 32749: smallest eigenvalue 0.004774, error bound 9.70e-13 : positive definite
+   exact LDL of the Gram matrix of 23 independent planes: all 23 pivots positive: True ; smallest pivot 1/3
+   determinant of the lattice spanned by the planes: 4 = 2^2
+
+q = 3 : Fermat hypersurface of degree 4 over F_9 ; isotropic points 22204 (expected 22204) ; planes in all 27328
+   random planes sampled: 700
+   rank of the Gram matrix: 184 (b_4 = 184) ; positive eigenvalues 184, negative 0, smallest positive 6.4307
+   Gram matrix of 184 planes independent modulo 32749: smallest eigenvalue 0.000032, error bound 3.31e-11 : positive definite
+   exact LDL of the Gram matrix of 184 independent planes: all 184 pivots positive: True ; smallest pivot 901867525968776378252231516654927985243632725107/457761040890480192657451621258819835674350344606306
+   determinant of the lattice spanned by the planes: 109418989131512359209 = 3^42
+
+q = 4 : Fermat hypersurface of degree 5 over F_16 ; isotropic points 279825 (expected 279825) ; planes in all 333125
+   random planes sampled: 2400
+   rank of the Gram matrix: 821 (b_4 = 821) ; positive eigenvalues 821, negative 0, smallest positive 6.3206
+   Gram matrix of 821 planes independent modulo 32749: smallest eigenvalue 0.000003, error bound 4.23e-10 : positive definite
+
+HERMITIAN PLANES: ALL PASS

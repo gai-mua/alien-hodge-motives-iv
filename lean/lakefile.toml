@@ -1,0 +1,7 @@
+name = "alien-hodge-motives-companion"
+version = "1.0.0"
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "b7fb16a940e9d6383e4376cecea18bb818a2d2e3"

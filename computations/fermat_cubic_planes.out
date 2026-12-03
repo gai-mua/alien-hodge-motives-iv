@@ -1,0 +1,6 @@
+p = 7   (p = 1 mod 3) : 405 planes, rank 21, positive definite: True, determinant of the lattice of planes 27 = 3^3
+p = 13  (p = 1 mod 3) : 405 planes, rank 21, positive definite: True, determinant of the lattice of planes 27 = 3^3
+p = 5   (supersingular) : 405 planes, rank 21, positive definite: True, determinant of the lattice of planes 27 = 3^3
+p = 2   (supersingular) : 405 planes, rank 21, positive definite: True, determinant of the lattice of planes 27 = 3^3
+
+FERMAT CUBIC PLANES: ALL PASS

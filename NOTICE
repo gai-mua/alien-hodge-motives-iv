@@ -1,0 +1,7 @@
+Alien Hodge Motives IV: Spectral Transfer and the Hodge Standard Conjecture in Positive Characteristic. Version 1.0.0.
+Copyright (c) 2026 Vincent Liu, WiseMotif.ai.
+
+The text of the paper (paper/) is licensed under the Creative Commons Attribution 4.0 International
+licence (LICENSE). The Lean code of the formal companion (lean/) is licensed under the Apache License,
+Version 2.0 (LICENSE-APACHE). Mathlib, on which the Lean companion depends, is distributed under the
+Apache License 2.0 by its authors and is not included here.

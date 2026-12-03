@@ -1,0 +1,139 @@
+# Anchors of the statements of AHM IV (the body carries no anchors; gate leanbody). Each entry: the label of a statement and the
+# Lean declarations of the companion on which its finite core rests. Written 2026-12-01 from the anchors of the draft.
+statements:
+  - label: lem:target-pattern
+    section: 'Sign patterns in characteristic zero'
+    file: parts/s03-signs.tex
+    declarations: [WeilT.no_kernel_t,WeilT.hodge_index_t]
+  - label: lem:pattern-spectrum
+    section: 'Sign patterns in characteristic zero'
+    file: parts/s03-signs.tex
+    declarations: [WeilT.sign_pattern]
+  - label: ex:cubic-scalar
+    section: 'Sign patterns in characteristic zero'
+    file: parts/s03-signs.tex
+    declarations: [WeilK.fujiki_operator]
+  - label: lem:div-positive
+    section: 'Specialisation'
+    file: parts/s04-specialization.tex
+    declarations: [WeilT.hodge_index_t]
+  - label: lem:spectral-root
+    section: 'The spectral transfer theorem'
+    file: parts/s05-transfer.tex
+    declarations: [WeilTstar.interp_sqrt,WeilTstar.sq_eq_neg,WeilTstar.isUnit_root,WeilTstar.coprime_interp]
+  - label: lem:transfer
+    section: 'The spectral transfer theorem'
+    file: parts/s05-transfer.tex
+    declarations: [WeilTstar.aeval_selfAdjoint,WeilTstar.aeval_stable,WeilTstar.spectral_transfer,WeilT.transfer_pos,WeilT.transfer_neg]
+  - label: lem:semidef-def
+    section: 'The spectral transfer theorem'
+    file: parts/s05-transfer.tex
+    declarations: [WeilT.semidef_strict]
+  - label: thm:mainA
+    section: 'The spectral transfer theorem'
+    file: parts/s05-transfer.tex
+    declarations: [WeilTstar.spectral_transfer,WeilT.transfer_pos,WeilT.semidef_strict,WeilT.sign_pattern,WeilT.hodge_index_t]
+  - label: prop:schur-reflections
+    section: 'Variants'
+    file: parts/s06-variants.tex
+    declarations: [WeilMStar.reflection_eigen,WeilMStar.ratio_conj,WeilMStar.ratio_eq_of_pairing,WeilMStar.eq_smul_of_span]
+  - label: cor:scalar
+    section: 'Variants'
+    file: parts/s06-variants.tex
+    declarations: [WeilMStar.const_neg,WeilMStar.coniveau_hsc]
+  - label: thm:mainB
+    section: 'Cubic fourfolds'
+    file: parts/s07-cubic.tex
+    declarations: [WeilD1.strict_of_pairing,WeilD1.divisorial_hsc]
+  - label: prop:cubic-explicit
+    section: 'Cubic fourfolds'
+    file: parts/s07-cubic.tex
+    declarations: [WeilK.fujiki_operator]
+  - label: thm:mainC
+    section: 'Fano complete intersections'
+    file: parts/s08-fano.tex
+    declarations: [WeilT.transfer_pos,WeilT.semidef_strict]
+  - label: lem:bs-factor
+    section: 'Rationally connected fourfolds'
+    file: parts/s09-rational.tex
+    declarations: [WeilTstar.injective_of_factor]
+  - label: thm:mainD
+    section: 'Rationally connected fourfolds'
+    file: parts/s09-rational.tex
+    declarations: [WeilTstar.injective_of_factor,WeilTstar.spectral_transfer,WeilT.semidef_strict]
+  - label: thm:mainE
+    section: 'The reduction theorem'
+    file: parts/s10-reduction.tex
+    declarations: [WeilTstar.spectral_transfer,WeilT.transfer_pos,WeilT.semidef_strict]
+  - label: prop:seed
+    section: 'The Hodge-index ladder'
+    file: parts/s12-ladder.tex
+    declarations: [WeilD1.seed_bound,WeilD1.seed_of_bound,WeilD1.ramanujan_of_seed,WeilD1.equal_of_edge]
+  - label: prop:ladder
+    section: 'The Hodge-index ladder'
+    file: parts/s12-ladder.tex
+    declarations: [WeilD1.ladder_g4,WeilD1.G4_posDef,WeilD1.G4_quad]
+  - label: prop:picard
+    section: 'The Hodge-index ladder'
+    file: parts/s12-ladder.tex
+    declarations: [WeilK.picard_selfint,WeilK.picard_rowsum,WeilK.eig_le_of_hodge_index,WeilK.picard_trivial_gt]
+  - label: rem:picard-edges
+    section: 'The Hodge-index ladder'
+    file: parts/s12-ladder.tex
+    declarations: [WeilK.picard_edge,WeilK.tempered_or_negative]
+  - label: thm:mainF
+    section: 'The Hodge-index ladder'
+    file: parts/s12-ladder.tex
+    declarations: [WeilD1.seed_bound,WeilD1.ladder_g4,WeilK.eig_le_of_hodge_index]
+  - label: prop:r7-galois
+    section: 'The rank-seven motives'
+    file: parts/s13-rank7.tex
+    declarations: [WeilAsai.tensor_e1,WeilAsai.tensor_e2,WeilAsai.tensor_charpoly,WeilAsai.pair_recovery]
+  - label: thm:mainG
+    section: 'The rank-seven motives'
+    file: parts/s13-rank7.tex
+    declarations: [WeilAsai.tensor_charpoly,WeilTstar.spectral_transfer,WeilT.semidef_strict]
+  - label: thm:amplification
+    section: 'The information principle'
+    file: parts/s14-information.tex
+    declarations: [WeilR1.sum_prod_eq_pow,WeilR1.prod_sign,WeilR1.sum_signs,WeilR1.neg_count_formula,WeilR1.diag_tensor]
+  - label: cor:odd-criterion
+    section: 'The information principle'
+    file: parts/s14-information.tex
+    declarations: [WeilR1.odd_threshold,WeilR1.hsc_of_amplified,WeilR1.even_exception,WeilR1.posDef_tensor]
+  - label: prop:mod4-neutral
+    section: 'The information principle'
+    file: parts/s14-information.tex
+    declarations: [WeilR1.mod4_neutral]
+  - label: prop:rosati
+    section: 'The information principle'
+    file: parts/s14-information.tex
+    declarations: [WeilR1.rosati_threshold,WeilR1.rosati_threshold_sharp]
+  - label: prop:commutative
+    section: 'The information principle'
+    file: parts/s14-information.tex
+    declarations: [WeilR1.commutative_below_threshold]
+  - label: thm:sign-blind
+    section: 'The information principle'
+    file: parts/s14-information.tex
+    declarations: [WeilR1.sign_blind_bound]
+  - label: prop:weil-criterion
+    section: 'The Weil conjectures'
+    file: appendix/g-weil.tex
+    declarations: [spectrum_of_similarity,norm_of_similarity]
+  - label: rem:counting-barrier
+    section: 'The Weil conjectures'
+    file: appendix/g-weil.tex
+    declarations: [counting_not_sharp,bound_gap_q3,J3_symm,J3_eigen]
+  - label: rem:mod4-anchor
+    section: 'Signatures on fourfolds'
+    file: parts/s06b-examples.tex
+    declarations: [WeilT.anchor_count]
+  - label: lem:fujiki-trace
+    section: 'Fourfolds of \texorpdfstring{$\mathrm K3^{[2]'
+    file: parts/s07b-hyperkahler.tex
+    declarations: [WeilK.fujiki_operator]
+  - label: prop:sym2
+    section: 'Fourfolds of \texorpdfstring{$\mathrm K3^{[2]'
+    file: parts/s07b-hyperkahler.tex
+    declarations: [WeilK.sym2_form_pos,WeilK.trace_mul_self_symm,WeilK.trace_mul_self_nonneg,WeilK.trace_mul_self_eq_zero]

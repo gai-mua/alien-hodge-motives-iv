@@ -1,0 +1,25 @@
+== world 0   F = Q(sqrt 2)   weight (2,4)
+   q    (dF/q)   P          S2         T1     T2     T3     T4      A_Q, A_Q'
+   7    1        448        1408       True   True   True   True    (48 +- 16 sqrt2)/2  [|.| <= 37.04]
+   31   1        -31744     67584      True   True   True   True    (64 +- 256 sqrt2)/2  [|.| <= 345.20]
+   73   1        530564     1093896    True   True   True   True    (1468 +- 128 sqrt2)/2  [|.| <= 1247.42]
+   79   1        20224      501248     True   True   True   True    (736 +- 480 sqrt2)/2  [|.| <= 1404.33]
+   103  1        59328      160128     True   True   True   True    (528 +- 144 sqrt2)/2  [|.| <= 2090.67]
+   127  1        -260096    1323008    True   True   True   True    (896 +- 960 sqrt2)/2  [|.| <= 2862.43]
+== world 1   F = Q(sqrt 10)   weight (2,4)
+   q    (dF/q)   P          S2         T1     T2     T3     T4      A_Q, A_Q'
+   31   1        1984       27008      True   True   True   True    (176 +- 48 sqrt10)/2  [|.| <= 345.20]
+   41   1        -23616     160128     True   True   True   True    (336 +- 144 sqrt10)/2  [|.| <= 525.06]
+   71   1        163584     419328     True   True   True   True    (864 +- 96 sqrt10)/2  [|.| <= 1196.51]
+== world 2   F = Q(sqrt 2)   weight (3,3)
+   q    (dF/q)   P          S2         T1     T2     T3     T4      A_Q, A_Q'
+   7    1        4          136        True   True   True   True    (12 +- 8 sqrt2)/2  [|.| <= 14.00]
+   31   1        -796       1608       True   True   True   True    (4 +- 40 sqrt2)/2  [|.| <= 62.00]
+   73   1        932        3912       True   True   True   True    (76 +- 32 sqrt2)/2  [|.| <= 146.00]
+   97   1        -24604     51144      True   True   True   True    (44 +- 224 sqrt2)/2  [|.| <= 194.00]
+   127  1        -92        10184      True   True   True   True    (100 +- 72 sqrt2)/2  [|.| <= 254.00]
+== world 3   F = Q(sqrt 30)   weight (2,4)
+   q    (dF/q)   P          S2         T1     T2     T3     T4      A_Q, A_Q'
+
+split primes tested: 14
+R7 GALOIS: ALL PASS
