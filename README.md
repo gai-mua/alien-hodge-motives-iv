@@ -28,17 +28,17 @@ The method is a transfer of positivity along correspondences that lift to charac
 the Hodge–Riemann relations make the operator comparing the intersection form of the variety with the divisor form of
 an auxiliary variety semisimple with positive spectrum; its minimal polynomial survives specialisation, and a square
 root of the operator, a polynomial in it, carries the Hodge index theorem of the auxiliary variety in characteristic
-\(p\) to the intersection form on algebraic classes. The algebraic classes need not lift, and the correspondence need
+$p$ to the intersection form on algebraic classes. The algebraic classes need not lift, and the correspondence need
 not be an isometry.
 
 The same method gives the standard conjectures for Gushel–Mukai fourfolds, for cubic sixfolds and eightfolds with
 smooth schemes of linear spaces, and for Fermat hypersurfaces of every even dimension at almost all supersingular
-primes. It identifies the lattices of algebraic classes of supersingular cubic fourfolds in characteristic \(p \ge 5\)
-as positive definite lattices of determinant \(p^{2\sigma}\). It deduces that, for almost all reductions, the Hodge-type
+primes. It identifies the lattices of algebraic classes of supersingular cubic fourfolds in characteristic $p \ge 5$
+as positive definite lattices of determinant $p^{2\sigma}$. It deduces that, for almost all reductions, the Hodge-type
 conjecture in codimension two for fourfolds of Hodge level at most two follows from existence statements in
 characteristic zero; derives the positivity of the Goren–Oort cycles on quaternionic Shimura varieties from the Hodge
 index theorem on an auxiliary surface; and reduces the undecided sign of the rank-seven hypergeometric motives of the
-first paper of this series to the algebraicity of one Tate class over \(\mathbb{Q}\). It proves that formal operations
+first paper of this series to the algebraicity of one Tate class over $\mathbb{Q}$. It proves that formal operations
 on a variety and its powers cannot produce the missing sign, and locates the remaining wall in Hodge level four
 outside abelian type. The finite cores are verified in Lean 4. The standard conjectures for general varieties are not
 proved.
@@ -51,15 +51,15 @@ proved.
 | Fano complete intersections | All standard conjectures when the variety of lines is smooth of the expected dimension. |
 | Reductions | Almost all reductions of every rationally connected fourfold over a number field. |
 | Further cases | Gushel–Mukai fourfolds, cubic sixfolds and eightfolds, Fermat hypersurfaces at almost all supersingular primes. |
-| Lattices | Supersingular cubic fourfolds in characteristic \(p \ge 5\): positive definite lattices of determinant \(p^{2\sigma}\). |
-| Rank seven | The undecided sign reduces to the algebraicity of one Tate class over \(\mathbb{Q}\). |
+| Lattices | Supersingular cubic fourfolds in characteristic $p \ge 5$: positive definite lattices of determinant $p^{2\sigma}$. |
+| Rank seven | The undecided sign reduces to the algebraicity of one Tate class over $\mathbb{Q}$. |
 | Formal core | 65 theorems in 9 Lean files, three standard axioms only. |
 
 ## The architecture of the argument
 
 The transfer is made of four steps. The Hodge–Riemann relations of an auxiliary variety make a comparison operator
 semisimple with positive spectrum on the generic fibre. Its minimal polynomial survives specialisation, so the
-operator stays semisimple in characteristic \(p\). A square root of the operator, which is a polynomial in it, is
+operator stays semisimple in characteristic $p$. A square root of the operator, which is a polynomial in it, is
 algebraic and defined over the same field. Applying it to the Hodge index theorem of the auxiliary variety gives
 positivity of the intersection form on the algebraic classes of the original variety — without the classes lifting and
 without the correspondence being an isometry.
